@@ -8,8 +8,10 @@ LLM replies that must be CSV, a SQL query or a value matching a pattern are ofte
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-response-format-enforcer
+pip install "git+https://github.com/Trysac/u202-response-format-enforcer"
 ```
 
 ## Quick Example
