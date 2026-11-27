@@ -1,7 +1,6 @@
 # trysac-response-format-enforcer
 
 [![PyPI version](https://badge.fury.io/py/trysac-response-format-enforcer.svg)](https://badge.fury.io/py/trysac-response-format-enforcer)
-[![Python versions](https://img.shields.io/pypi/pyversions/trysac-response-format-enforcer.svg)](https://pypi.org/project/trysac-response-format-enforcer/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 LLM replies that must be CSV, a SQL query or a value matching a pattern are often almost right: a missing column, a non-numeric cell, a query against a table that does not exist. JSON has mature validation tools, but these formats get ad hoc parsing and unbounded retries. This library validates each format with exact, path-addressed issues and runs a bounded re-ask loop that feeds the issues back to the model.
